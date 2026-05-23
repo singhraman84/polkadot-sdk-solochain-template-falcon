@@ -51,8 +51,11 @@ fn testnet_genesis(
 
 /// Return the development genesis config.
 pub fn development_config_genesis() -> Value {
-	let dilithium: AccountId =
-        AccountId::from_ss58check("5FvvoNFbHzhYjAfXYesS5b5RNhA48EJdT66mCn8VrXJm4Szi")
+	let falcon512_account: AccountId =
+        AccountId::from_ss58check("5F6qHn9PQnyLr8bgKV4DFnnNxd97qwmKg992AyUrvPecAHwW")      //This is precomputed accountid32 from a determinstic seed.Refer my github repo
+            .expect("valid ss58 for AccountId");
+        let falcon1024_account: AccountId =
+        AccountId::from_ss58check("5EJbP5Mw8uvv67WXyQwW1mG2wCq4631JVsoM3xiuQu2Rj8mZ")     //This is precomputed accountid32 from a determinstic seed.Refer my github repo
             .expect("valid ss58 for AccountId");
 
 	testnet_genesis(
@@ -65,7 +68,8 @@ pub fn development_config_genesis() -> Value {
 			Sr25519Keyring::Bob.to_account_id(),
 			Sr25519Keyring::AliceStash.to_account_id(),
 			Sr25519Keyring::BobStash.to_account_id(),
-			dilithium,
+			falcon512_account,
+			falcon1024_account,
 		],
 		sp_keyring::Sr25519Keyring::Alice.to_account_id(),
 	)
@@ -73,16 +77,20 @@ pub fn development_config_genesis() -> Value {
 
 /// Return the local genesis config preset.
 pub fn local_config_genesis() -> Value {
-    let dilithium: AccountId =
-        AccountId::from_ss58check("5FvvoNFbHzhYjAfXYesS5b5RNhA48EJdT66mCn8VrXJm4Szi")
+    let falcon512_account: AccountId =
+        AccountId::from_ss58check("5F6qHn9PQnyLr8bgKV4DFnnNxd97qwmKg992AyUrvPecAHwW")            //This is precomputed accountid32 from a determinstic seed.Refer my github repo
             .expect("valid ss58 for AccountId");
-
+    let falcon1024_account: AccountId =
+        AccountId::from_ss58check("5EJbP5Mw8uvv67WXyQwW1mG2wCq4631JVsoM3xiuQu2Rj8mZ")          //This is precomputed accountid32 from a determinstic seed.Refer my github repo
+            .expect("valid ss58 for AccountId");
+            
     let mut endowed_accounts = Sr25519Keyring::iter()
         .filter(|v| v != &Sr25519Keyring::One && v != &Sr25519Keyring::Two)
         .map(|v| v.to_account_id())
         .collect::<Vec<_>>();
 
-    endowed_accounts.push(dilithium);
+    endowed_accounts.push(falcon512_account);
+    endowed_accounts.push(falcon1024_account);
 
     testnet_genesis(
         vec![
