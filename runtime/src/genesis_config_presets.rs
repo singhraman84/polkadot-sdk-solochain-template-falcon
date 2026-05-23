@@ -52,10 +52,10 @@ fn testnet_genesis(
 /// Return the development genesis config.
 pub fn development_config_genesis() -> Value {
 	let falcon512_account: AccountId =
-        AccountId::from_ss58check("5F6qHn9PQnyLr8bgKV4DFnnNxd97qwmKg992AyUrvPecAHwW")      //This is precomputed accountid32 from a determinstic seed.Refer my github repo
+        AccountId::from_ss58check("5HG3rzNxMmxMmomx3bNZ4hq3vA7A8DhGmE11QHnfuboGjYrY")      //This is precomputed accountid32 from a determinstic seed.Refer my github repo
             .expect("valid ss58 for AccountId");
         let falcon1024_account: AccountId =
-        AccountId::from_ss58check("5EJbP5Mw8uvv67WXyQwW1mG2wCq4631JVsoM3xiuQu2Rj8mZ")     //This is precomputed accountid32 from a determinstic seed.Refer my github repo
+        AccountId::from_ss58check("5GSWbiZ64aoCB8FYsbRUgUHJwBSTXhgsezwnogeVK8VEemeA")     //This is precomputed accountid32 from a determinstic seed.Refer my github repo
             .expect("valid ss58 for AccountId");
 
 	testnet_genesis(
@@ -78,10 +78,10 @@ pub fn development_config_genesis() -> Value {
 /// Return the local genesis config preset.
 pub fn local_config_genesis() -> Value {
     let falcon512_account: AccountId =
-        AccountId::from_ss58check("5F6qHn9PQnyLr8bgKV4DFnnNxd97qwmKg992AyUrvPecAHwW")            //This is precomputed accountid32 from a determinstic seed.Refer my github repo
+        AccountId::from_ss58check("5HG3rzNxMmxMmomx3bNZ4hq3vA7A8DhGmE11QHnfuboGjYrY")            //This is precomputed accountid32 from a determinstic seed.Refer my github repo
             .expect("valid ss58 for AccountId");
     let falcon1024_account: AccountId =
-        AccountId::from_ss58check("5EJbP5Mw8uvv67WXyQwW1mG2wCq4631JVsoM3xiuQu2Rj8mZ")          //This is precomputed accountid32 from a determinstic seed.Refer my github repo
+        AccountId::from_ss58check("5GSWbiZ64aoCB8FYsbRUgUHJwBSTXhgsezwnogeVK8VEemeA")          //This is precomputed accountid32 from a determinstic seed.Refer my github repo
             .expect("valid ss58 for AccountId");
             
     let mut endowed_accounts = Sr25519Keyring::iter()
