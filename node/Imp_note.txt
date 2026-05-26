@@ -1,0 +1,3 @@
+This Node is converted to instant node so that it can produce blocks instantly for benchmarking like transaction latency measurement. To convert back to normal node do the folowing:
+1. Change the polkadot-sdk-solochain-template-falcon/node/Cargo(copy).txt to Cargo.toml
+2. Change the polkadot-sdk-solochain-template-falcon/node/src/service(copy).rs.txt to service.rs

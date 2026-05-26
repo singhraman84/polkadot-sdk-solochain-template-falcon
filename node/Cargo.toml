@@ -40,6 +40,8 @@ sc-consensus-grandpa.default-features = true
 sc-consensus-grandpa.workspace = true
 sc-consensus.default-features = true
 sc-consensus.workspace = true
+sc-consensus-manual-seal.default-features = true
+sc-consensus-manual-seal.workspace = true
 sc-executor.default-features = true
 sc-executor.workspace = true
 sc-network.default-features = true
@@ -104,3 +106,4 @@ try-runtime = [
 	"solochain-template-runtime/try-runtime",
 	"sp-runtime/try-runtime",
 ]
+
