@@ -39,6 +39,7 @@ This version uses the normal Substrate consensus setup:
 - **GRANDPA** for finality
 
 Blocks are produced periodically and finalised after consensus.
+There are two branches: the master branch uses the normal Substrate block generation mechanism and generates a block every 6 seconds. The falcon-instant branch is for benchmarking purposes. If you use this branch, the block generation will be instant, almost always one transaction per block. The block will be generated if there are any transactions or extrinsics to finalise.
 
 Run with:
 
