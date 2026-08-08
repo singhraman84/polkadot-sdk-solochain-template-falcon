@@ -102,7 +102,8 @@ Also, because we have made changes in sp-core, we will need to tell the UI how t
 
 - In the top navigation bar, go to Settings > Developer.
 - Paste your Solochain’s custom JSON types (as given below) into the text area and click Save & Apply.
-
+  
+```json
 {
   "MultiSignature": {
     "_enum": {
@@ -128,6 +129,7 @@ Also, because we have made changes in sp-core, we will need to tell the UI how t
     "public": "[u8;1793]"
   }
 }
+```
 
 
 **Step 3: Run the experiments using the custom Subxt client**
