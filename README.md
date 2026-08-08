@@ -44,7 +44,8 @@ There are two branches: the master branch uses the normal Substrate block genera
 Run with:
 
 ```bash
-Build the node: bcargo build --release
+Build the node: cargo build --release
+
 Run the node:
 ./target/release/solochain-template-node --dev
 ```
