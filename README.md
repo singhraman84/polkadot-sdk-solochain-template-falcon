@@ -159,12 +159,12 @@ _rustfmt src/chain_readable.rs_
 cargo build --release
 
 - **Run the client:**
-cargo run
+cargo run --release
 
 This will use the modified subxt library (from my GitHub repo) and submit extrisnsics signed using ser25519, ecdsa, Falcon 512 and Falcon 1024 DSA and submit them to the running solochain. 
 
 **Step 4: Explore the blocks and transactions in a web browser**
-Again, visit the web browser that you configured in step 2. You should see the number of blocks generated, and on the right side, you will see a list of all transactions. Now, explore the transactions specifically transfer-related and note the account IDs which are associated with user accounts that used various DSAs, including Falcon. 
+Again, visit the web browser that you configured in step 2. You should see the number of blocks generated, and on the right side, you will see a list of all transactions. Now, explore the transactions, specifically transfer-related and note the account IDs which are associated with user accounts that used various DSAs, including Falcon. 
 
 
 **Additional Notes:** 
